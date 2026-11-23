@@ -1,12 +1,12 @@
 {
   "count": 600,
   "by_license": {
-    "GPL-3.0": 166,
-    "MIT": 242,
+    "GPL-3.0": 167,
+    "MIT": 240,
     "MPL-2.0": 6,
     "LGPL-2.1": 5,
     "GPL-2.0": 52,
-    "APACHE-2.0": 75,
+    "APACHE-2.0": 76,
     "AGPL-3.0": 28,
     "BSD-3-CLAUSE": 10,
     "BSD-2-CLAUSE": 4,
@@ -14,12 +14,12 @@
     "UNLICENSE": 5
   },
   "by_language": {
-    "Java": 84,
-    "C#": 144,
+    "Java": 83,
+    "C#": 145,
     "C++": 150,
-    "Kotlin": 27,
+    "Kotlin": 28,
     "C": 71,
-    "Rust": 84,
+    "Rust": 83,
     "GDScript": 37,
     "Pascal": 1,
     "Go": 1,
