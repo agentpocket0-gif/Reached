@@ -1,12 +1,12 @@
 {
   "count": 1000,
   "by_license": {
-    "MIT": 652,
+    "MIT": 651,
     "GPL-3.0": 165,
     "AGPL-3.0": 65,
-    "MPL-2.0": 11,
-    "APACHE-2.0": 59,
-    "UNLICENSE": 14,
+    "MPL-2.0": 12,
+    "APACHE-2.0": 60,
+    "UNLICENSE": 13,
     "BSD-3-CLAUSE": 14,
     "GPL-2.0": 11,
     "LGPL-2.1": 4,
