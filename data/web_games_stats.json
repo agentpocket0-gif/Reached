@@ -1,9 +1,9 @@
 {
   "count": 1000,
   "by_license": {
-    "MIT": 651,
-    "GPL-3.0": 165,
-    "AGPL-3.0": 65,
+    "MIT": 649,
+    "GPL-3.0": 166,
+    "AGPL-3.0": 66,
     "MPL-2.0": 12,
     "APACHE-2.0": 60,
     "UNLICENSE": 13,
@@ -14,7 +14,7 @@
     "LGPL-3.0": 3
   },
   "by_language": {
-    "JavaScript": 649,
-    "TypeScript": 351
+    "JavaScript": 645,
+    "TypeScript": 355
   }
 }
